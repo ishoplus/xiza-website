@@ -15,7 +15,7 @@
 - 非官方專案，與 Anthropic 無關（Unofficial · not affiliated with Anthropic）。
 
 ## 企業系統示範
-- 作品頁（創辦人 Sho Wang 的項目介紹）：https://www.xi-za.com/work.html
+- 企業知識庫與本體平台介紹：https://www.xi-za.com/work.html
 - 知識庫：https://ask.xi-za.com（依權限回答，每句附原文出處；示範站的回答是預先錄好的）
 - 本體平台：https://onto.xi-za.com（把批次、機台、配方等資料連起來查）
 - 兩個示範站都只用模擬資料，不是客戶案例。

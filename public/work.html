@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>作品｜Sho Wang · Xiza</title>
-<meta name="description" content="Sho Wang 的作品：企業知識庫、本體平台、三貓日和、Cubbi。從產品設計到開發、部署一個人完成，都可以直接打開試。">
+<title>企業知識庫與本體平台｜Xiza</title>
+<meta name="description" content="Xiza 的企業 AI 系統：可追溯原文、依權限回答的知識庫，以及統一製造資料語意的本體平台。提供線上示範。">
 <link rel="canonical" href="https://www.xi-za.com/work.html"><link rel="icon" href="/img/app-icon.jpg">
-<meta property="og:title" content="作品｜Sho Wang · Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
+<meta property="og:title" content="企業知識庫與本體平台｜Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#1b2233;background:#f4f5f8;-webkit-font-smoothing:antialiased}
@@ -33,35 +33,35 @@ footer{padding:30px 5vw 40px;font-size:13px;color:#5d6678;display:flex;flex-wrap
 </style></head><body>
 <a class="logo" href="/" aria-label="Xiza 首頁"><img src="/img/app-icon.jpg" alt=""></a>
 <main>
-  <header><h1>作品</h1><p class="lead">我是 Sho Wang。這裡的東西從產品設計、開發到部署都由我一個人完成，過程中用 AI 協作。每一個都可以直接打開試。</p></header>
+  <header><h1>企業知識庫與本體平台</h1><p class="lead">讓 AI 依據企業自己的文件與資料回答，每個結論都有來源，每次存取都受權限控管。</p><p class="tech">產品設計與開發：Sho Wang</p></header>
 
   <section><a class="shot" href="https://ask.xi-za.com/" aria-label="打開知識庫示範"><img src="/v/20261230/kb.webp" width="1440" height="900" alt="知識庫：左邊是回答，右邊是原文，引用的那一句被框起來"></a>
     <div class="row"><h2>企業知識庫</h2><a class="btn" href="https://ask.xi-za.com/">打開示範</a></div>
-    <p class="sum">公司的規範、報告和參數表散在各處，問 AI 又怕它亂答。這套系統讀進這些文件，用問的就能找到答案，而且每個答案都能點回原文核對。</p>
-    <div class="cols"><div><h3>做了什麼</h3><ul>
-      <li>解析 Word、Excel、PPT、PDF，包含複雜表格、流程圖和掃描頁</li>
-      <li>回答逐句對照原文，找不到依據就直說沒有</li>
-      <li>權限跟著文件走，沒權限的人問不出內容</li>
-      <li>文件換版後，引用舊版的知識會自動標成待複核</li></ul></div>
-      <div><h3>可以這樣試</h3><ol>
-      <li>點「ETCH-03 CD 偏高的根本原因是什么？」</li><li>點答案裡的編號看原文</li><li>右上角換成「林工」再問一次，會因為沒有權限而查不到</li></ol></div></div>
-    <p class="tech">Python、混合檢索與重排、SQLite／PostgreSQL、MCP。示範站的回答是預先錄好的。</p></section>
+    <p class="sum">整合規範、報告與參數表，以自然語言查詢。回答附原文出處，可直接定位到引用段落。</p>
+    <div class="cols"><div><h3>核心能力</h3><ul>
+      <li>文件解析：Word、Excel、PPT、PDF，支援複雜表格、流程圖與掃描頁</li>
+      <li>來源核對：回答逐句比對原文，無依據時不作答</li>
+      <li>權限控管：檢索與回答均依使用者的文件權限</li>
+      <li>版本管理：文件換版後，引用舊版的知識自動列入複核</li></ul></div>
+      <div><h3>示範流程</h3><ol>
+      <li>選擇「ETCH-03 CD 偏高的根本原因是什么？」</li><li>點選引用編號，定位至原文段落</li><li>切換身分為「林工」後重新提問，比較權限差異</li></ol></div></div>
+    <p class="tech">技術：Python、混合檢索與重排、SQLite／PostgreSQL、MCP。示範站採用預錄回答。</p></section>
 
   <section><a class="shot" href="https://onto.xi-za.com/carbon" aria-label="打開本體平台示範"><img src="/v/20261230/onto.webp" width="1440" height="900" loading="lazy" alt="本體平台：一個批次連到加工記錄、機台、配方與稽核發現的關係圖"></a>
     <div class="row"><h2>本體平台</h2><a class="btn" href="https://onto.xi-za.com/carbon">打開示範</a></div>
-    <p class="sum">工廠的資料分在很多系統裡，表名和代碼只有少數人看得懂。這個平台把它們整理成批次、機台、配方這些大家認得的東西，人和 AI 都用同一套說法查。</p>
-    <div class="cols"><div><h3>做了什麼</h3><ul>
-      <li>從資料表自動找出關係，AI 提出模型，由人確認</li>
-      <li>關係圖、趨勢分析、報告和規則稽核</li>
-      <li>依部門、層級和機密等級控管，能看和能做分開管</li>
-      <li>AI 的回答可以追到每一步查了哪張表</li></ul></div>
-      <div><h3>可以這樣試</h3><ol>
-      <li>首頁看被扣留的批次和稽核建議</li><li>到「关系图」輸入 NA260908</li><li>按「展开影响范围」，看它牽連到哪些機台和配方</li></ol></div></div>
-    <p class="tech">Python、DuckDB、TypeScript、MCP。概念模型參考 Palantir Foundry Ontology。</p></section>
+    <p class="sum">將分散在各系統的製造資料，統一為批次、機台、配方等業務物件及其關係，供人員與 AI 以同一套定義查詢、分析與稽核。</p>
+    <div class="cols"><div><h3>核心能力</h3><ul>
+      <li>本體建模：自動識別資料表關聯，AI 提出模型，人工審核</li>
+      <li>分析與稽核：關係圖、趨勢分析、報告、規則稽核</li>
+      <li>權限控管：依部門、層級與機密等級，檢視與操作分別授權</li>
+      <li>查詢追溯：AI 回答可追溯至每一步查詢的資料表</li></ul></div>
+      <div><h3>示範流程</h3><ol>
+      <li>於首頁檢視扣留批次與稽核建議</li><li>在「关系图」輸入批號 NA260908</li><li>執行「展开影响范围」，檢視關聯的機台與配方</li></ol></div></div>
+    <p class="tech">技術：Python、DuckDB、TypeScript、MCP。概念模型參考 Palantir Foundry Ontology。</p></section>
 
-  <section><h2>其他作品</h2><div class="more">
-    <a class="card" href="https://cats.xi-za.com/?ref=work"><img src="/v/20261026/cats-icon.png" alt="" loading="lazy"><div><b>三貓日和</b><span>照著家裡三隻貓做的手機養貓遊戲</span></div></a>
-    <a class="card" href="https://github.com/ishoplus/cubbi"><img src="/v/20261026/office-grow.jpg" alt="" loading="lazy"><div><b>Cubbi</b><span>把 Claude Code 的對話變成積木辦公室，開源</span></div></a></div></section>
+  <section><h2>其他產品</h2><div class="more">
+    <a class="card" href="https://cats.xi-za.com/?ref=work"><img src="/v/20261026/cats-icon.png" alt="" loading="lazy"><div><b>三貓日和</b><span>手機網頁養成遊戲</span></div></a>
+    <a class="card" href="https://github.com/ishoplus/cubbi"><img src="/v/20261026/office-grow.jpg" alt="" loading="lazy"><div><b>Cubbi</b><span>Claude Code 工作狀態的 3D 視覺化工具，開源</span></div></a></div></section>
 </main>
-<footer><div>© 2026 係咱股份有限公司 Xiza · support@xi-za.com</div><div>企業系統的示範全部使用模擬資料</div></footer>
+<footer><div>© 2026 係咱股份有限公司 Xiza · support@xi-za.com</div><div>企業系統示範均使用模擬資料</div></footer>
 </body></html>
