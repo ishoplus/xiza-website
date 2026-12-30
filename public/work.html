@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>企業系統示範｜Xiza</title>
-<meta name="description" content="Xiza 的企業系統示範：附原文出處、依權限回答的知識庫，以及把批次、機台、配方連起來查的本體平台。全部使用模擬資料。">
+<title>作品｜Sho Wang · Xiza</title>
+<meta name="description" content="Sho Wang 的作品：企業知識庫、本體平台、三貓日和、Cubbi。從產品設計到開發、部署一個人完成，都可以直接打開試。">
 <link rel="canonical" href="https://www.xi-za.com/work.html"><link rel="icon" href="/img/app-icon.jpg">
-<meta property="og:title" content="企業系統示範｜Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
+<meta property="og:title" content="作品｜Sho Wang · Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#1b2233;background:#f4f5f8;-webkit-font-smoothing:antialiased}
@@ -13,7 +13,19 @@ main{max-width:1180px;margin:0 auto;padding:12px 5vw 60px;display:grid;gap:72px}
 .shot{display:block;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px #1b223326;transition:transform .25s}
 .shot:hover{transform:translateY(-3px)}.shot img{display:block;width:100%;height:auto}
 .row{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px}
-h1{font-size:clamp(22px,3vw,30px);font-weight:700}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:800;line-height:1.25}
+.lead{margin-top:14px;font-size:17px;line-height:1.8;color:#4b5568;max-width:40em}
+h2{font-size:clamp(23px,3vw,30px);font-weight:700}
+.sum{margin-top:12px;font-size:17px;line-height:1.8;max-width:42em}
+.cols{display:grid;grid-template-columns:1.4fr 1fr;gap:20px 56px;margin-top:24px}
+h3{font-size:14px;font-weight:600;color:#5d6678;margin-bottom:8px}
+.cols ul,.cols ol{padding-left:1.2em;line-height:1.75;font-size:15.5px}.cols li+li{margin-top:6px}
+.tech{margin-top:20px;font-size:14px;line-height:1.7;color:#5d6678}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px}
+.card{display:flex;gap:18px;align-items:center;padding:20px;border-radius:14px;background:#fff;text-decoration:none}
+.card img{width:76px;height:76px;border-radius:14px;object-fit:cover;flex:none}.card b{font-size:18px}.card span{display:block;margin-top:4px;font-size:14.5px;line-height:1.6;color:#4b5568}
+.card:focus-visible{outline:3px solid #4b7bec;outline-offset:3px}
+@media(max-width:760px){.cols,.more{grid-template-columns:1fr}main{gap:60px}}
 .btn{flex:none;padding:13px 30px;border-radius:999px;background:#1b2233;color:#fff;font-weight:600;text-decoration:none}
 .btn:focus-visible,.shot:focus-visible{outline:3px solid #4b7bec;outline-offset:3px}
 footer{padding:30px 5vw 40px;font-size:13px;color:#5d6678;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between}
@@ -21,10 +33,35 @@ footer{padding:30px 5vw 40px;font-size:13px;color:#5d6678;display:flex;flex-wrap
 </style></head><body>
 <a class="logo" href="/" aria-label="Xiza 首頁"><img src="/img/app-icon.jpg" alt=""></a>
 <main>
+  <header><h1>作品</h1><p class="lead">我是 Sho Wang。這裡的東西從產品設計、開發到部署都由我一個人完成，過程中用 AI 協作。每一個都可以直接打開試。</p></header>
+
   <section><a class="shot" href="https://ask.xi-za.com/" aria-label="打開知識庫示範"><img src="/v/20261230/kb.webp" width="1440" height="900" alt="知識庫：左邊是回答，右邊是原文，引用的那一句被框起來"></a>
-    <div class="row"><h1>知識庫</h1><a class="btn" href="https://ask.xi-za.com/">打開示範</a></div></section>
+    <div class="row"><h2>企業知識庫</h2><a class="btn" href="https://ask.xi-za.com/">打開示範</a></div>
+    <p class="sum">公司的規範、報告和參數表散在各處，問 AI 又怕它亂答。這套系統讀進這些文件，用問的就能找到答案，而且每個答案都能點回原文核對。</p>
+    <div class="cols"><div><h3>做了什麼</h3><ul>
+      <li>解析 Word、Excel、PPT、PDF，包含複雜表格、流程圖和掃描頁</li>
+      <li>回答逐句對照原文，找不到依據就直說沒有</li>
+      <li>權限跟著文件走，沒權限的人問不出內容</li>
+      <li>文件換版後，引用舊版的知識會自動標成待複核</li></ul></div>
+      <div><h3>可以這樣試</h3><ol>
+      <li>點「ETCH-03 CD 偏高的根本原因是什么？」</li><li>點答案裡的編號看原文</li><li>右上角換成「林工」再問一次，會因為沒有權限而查不到</li></ol></div></div>
+    <p class="tech">Python、混合檢索與重排、SQLite／PostgreSQL、MCP。示範站的回答是預先錄好的。</p></section>
+
   <section><a class="shot" href="https://onto.xi-za.com/carbon" aria-label="打開本體平台示範"><img src="/v/20261230/onto.webp" width="1440" height="900" loading="lazy" alt="本體平台：一個批次連到加工記錄、機台、配方與稽核發現的關係圖"></a>
-    <div class="row"><h1>本體平台</h1><a class="btn" href="https://onto.xi-za.com/carbon">打開示範</a></div></section>
+    <div class="row"><h2>本體平台</h2><a class="btn" href="https://onto.xi-za.com/carbon">打開示範</a></div>
+    <p class="sum">工廠的資料分在很多系統裡，表名和代碼只有少數人看得懂。這個平台把它們整理成批次、機台、配方這些大家認得的東西，人和 AI 都用同一套說法查。</p>
+    <div class="cols"><div><h3>做了什麼</h3><ul>
+      <li>從資料表自動找出關係，AI 提出模型，由人確認</li>
+      <li>關係圖、趨勢分析、報告和規則稽核</li>
+      <li>依部門、層級和機密等級控管，能看和能做分開管</li>
+      <li>AI 的回答可以追到每一步查了哪張表</li></ul></div>
+      <div><h3>可以這樣試</h3><ol>
+      <li>首頁看被扣留的批次和稽核建議</li><li>到「关系图」輸入 NA260908</li><li>按「展开影响范围」，看它牽連到哪些機台和配方</li></ol></div></div>
+    <p class="tech">Python、DuckDB、TypeScript、MCP。概念模型參考 Palantir Foundry Ontology。</p></section>
+
+  <section><h2>其他作品</h2><div class="more">
+    <a class="card" href="https://cats.xi-za.com/?ref=work"><img src="/v/20261026/cats-icon.png" alt="" loading="lazy"><div><b>三貓日和</b><span>照著家裡三隻貓做的手機養貓遊戲</span></div></a>
+    <a class="card" href="https://github.com/ishoplus/cubbi"><img src="/v/20261026/office-grow.jpg" alt="" loading="lazy"><div><b>Cubbi</b><span>把 Claude Code 的對話變成積木辦公室，開源</span></div></a></div></section>
 </main>
-<footer><div>© 2026 係咱股份有限公司 Xiza · support@xi-za.com</div><div>示範站全部使用模擬資料</div></footer>
+<footer><div>© 2026 係咱股份有限公司 Xiza · support@xi-za.com</div><div>企業系統的示範全部使用模擬資料</div></footer>
 </body></html>
