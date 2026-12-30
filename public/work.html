@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>企業知識庫與本體平台｜Xiza</title>
-<meta name="description" content="Xiza 的企業 AI 系統：可追溯原文、依權限回答的知識庫，以及統一製造資料語意的本體平台。提供線上示範。">
+<title>企業 AI 系統｜Xiza</title>
+<meta name="description" content="Xiza 的企業 AI 系統：可追溯原文、依權限回答的知識庫，統一製造資料語意的本體平台，以及安裝於員工電腦的 AI 助手。">
 <link rel="canonical" href="https://www.xi-za.com/work.html"><link rel="icon" href="/img/app-icon.jpg">
-<meta property="og:title" content="企業知識庫與本體平台｜Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
+<meta property="og:title" content="企業 AI 系統｜Xiza"><meta property="og:image" content="https://www.xi-za.com/v/20261230/kb.webp">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;color:#1b2233;background:#f4f5f8;-webkit-font-smoothing:antialiased}
@@ -11,7 +11,7 @@ a{color:inherit}
 .logo{display:block;padding:22px 5vw}.logo img{width:32px;height:32px;border-radius:9px;display:block}
 main{max-width:1180px;margin:0 auto;padding:12px 5vw 60px;display:grid;gap:72px}
 .shot{display:block;border-radius:14px;overflow:hidden;box-shadow:0 24px 60px #1b223326;transition:transform .25s}
-.shot:hover{transform:translateY(-3px)}.shot img{display:block;width:100%;height:auto}
+.shot:hover{transform:translateY(-3px)}.still:hover{transform:none}.tag{flex:none;padding:8px 16px;border-radius:999px;background:#e4e7ee;font-size:14px;font-weight:600}.shot img{display:block;width:100%;height:auto}
 .row{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:22px}
 h1{font-size:clamp(30px,4.6vw,46px);font-weight:800;line-height:1.25}
 .lead{margin-top:14px;font-size:17px;line-height:1.8;color:#4b5568;max-width:40em}
@@ -33,7 +33,7 @@ footer{padding:30px 5vw 40px;font-size:13px;color:#5d6678;display:flex;flex-wrap
 </style></head><body>
 <a class="logo" href="/" aria-label="Xiza 首頁"><img src="/img/app-icon.jpg" alt=""></a>
 <main>
-  <header><h1>企業知識庫與本體平台</h1><p class="lead">讓 AI 依據企業自己的文件與資料回答，每個結論都有來源，每次存取都受權限控管。</p><p class="tech">產品設計與開發：Sho Wang</p></header>
+  <header><h1>企業 AI 系統</h1><p class="lead">查詢文件、分析資料、執行工作。回答附來源，操作受權限控管。</p><p class="tech">產品設計與開發：Sho Wang</p></header>
 
   <section><a class="shot" href="https://ask.xi-za.com/" aria-label="打開知識庫示範"><img src="/v/20261230/kb.webp" width="1440" height="900" alt="知識庫：左邊是回答，右邊是原文，引用的那一句被框起來"></a>
     <div class="row"><h2>企業知識庫</h2><a class="btn" href="https://ask.xi-za.com/">打開示範</a></div>
@@ -58,6 +58,18 @@ footer{padding:30px 5vw 40px;font-size:13px;color:#5d6678;display:flex;flex-wrap
       <div><h3>示範流程</h3><ol>
       <li>於首頁檢視扣留批次與稽核建議</li><li>在「关系图」輸入批號 NA260908</li><li>執行「展开影响范围」，檢視關聯的機台與配方</li></ol></div></div>
     <p class="tech">技術：Python、DuckDB、TypeScript、MCP。概念模型參考 Palantir Foundry Ontology。</p></section>
+
+  <section id="assistant"><div class="shot still"><img src="/v/20261230-assistant/full.webp" width="2160" height="1350" loading="lazy" alt="企業 AI 助手：讀取供應商交付記錄，產生逾期率圖表與月報"></div>
+    <div class="row"><h2>企業 AI 助手</h2><span class="tag">桌面應用</span></div>
+    <p class="sum">安裝於員工電腦的 AI 助手，以使用者本人的帳號與權限讀取檔案、分析資料並產出文件。會話與檔案保存在本機。</p>
+    <div class="cols"><div><h3>核心能力</h3><ul>
+      <li>任務執行：多步驟規劃與工具呼叫，支援子智能體</li>
+      <li>文件處理：Word、Excel、PPT 編輯與預覽，PDF 與圖片識別</li>
+      <li>操作確認：寫入檔案與執行命令前，先顯示內容並取得同意</li>
+      <li>擴充管理：技能、插件與助手由中央市場統一發布與更新</li></ul></div>
+      <div><h3>畫面流程</h3><ol>
+      <li>讀取供應商交付記錄與月報格式</li><li>統計逾期率並產生圖表</li><li>經使用者確認後，寫入月報檔案</li></ol></div></div>
+    <p class="tech">技術：Python、FastAPI、Vue 3、MCP、A2A，支援 Windows 與 macOS。示意畫面：AI 回應為預先撰寫，資料為模擬。</p></section>
 
   <section><h2>其他產品</h2><div class="more">
     <a class="card" href="https://cats.xi-za.com/?ref=work"><img src="/v/20261026/cats-icon.png" alt="" loading="lazy"><div><b>三貓日和</b><span>手機網頁養成遊戲</span></div></a>

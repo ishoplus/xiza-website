@@ -1,6 +1,6 @@
 # Xiza（係咱股份有限公司）
 
-> 台灣的一人公司，創辦人和 AI 一起做產品。目前公開的有：手機養貓遊戲「三貓日和」、開源專案「Cubbi」，以及兩個企業系統示範。
+> 台灣的一人公司，創辦人和 AI 一起做產品。目前公開的有：手機養貓遊戲「三貓日和」、開源專案「Cubbi」，以及企業 AI 系統（知識庫、本體平台、AI 助手）。
 
 ## 三貓日和
 - 網址：https://cats.xi-za.com
@@ -16,9 +16,10 @@
 - 非官方專案，與 Anthropic 無關（Unofficial · not affiliated with Anthropic）。
 
 ## 企業系統示範
-- 企業知識庫與本體平台介紹：https://www.xi-za.com/work.html
+- 企業 AI 系統介紹：https://www.xi-za.com/work.html
 - 知識庫：https://ask.xi-za.com（依權限回答，每句附原文出處；示範站的回答是預先錄好的）
 - 本體平台：https://onto.xi-za.com（把批次、機台、配方等資料連起來查）
+- 企業 AI 助手：安裝於員工電腦的桌面應用，處理文件、分析資料；無線上示範
 - 兩個示範站都只用模擬資料，不是客戶案例。
 
 ## 公司
