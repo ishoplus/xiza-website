@@ -25,6 +25,9 @@ h1 {font-size: clamp(36px,4vw,54px); margin: 12px 0}
 .title h2 {font-size: clamp(28px,2.5vw,36px)}
 .summary {font-size: 17px; color: var(--copy); margin-top: 17px; line-height: 1.85; text-wrap: pretty}
 figure {grid-area: 1/2/3/3; min-width: 0; align-self: center}
+@media (min-width: 901px) {
+  .assistant .features {grid-template-columns: repeat(3,minmax(0,1fr))}
+}
 .preview {border-radius: 13px; box-shadow: 0 10px 28px #303a6310; border: 1px solid #d7deeb}
 .expand {width: 42px; height: 42px}
 .caption {justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; margin-top: 14px; font-size: 14px; color: var(--muted)}
@@ -183,11 +186,11 @@ dd {margin: 0; font-size: 15px; color: var(--copy); text-wrap: pretty}
       <p class="summary">安裝於員工電腦，依使用者本人的帳號與權限讀取檔案、分析資料並產出文件。對話與檔案保存在本機。</p>
     </div>
     <figure>
-      <a class="preview" href="/v/20261230-astra/assistant-full.webp" data-origin="770 500" aria-label="放大檢視企業 AI 助手畫面">
-        <img src="/v/20261230-astra/assistant-full.webp" width="2160" height="1350" alt="企業 AI 助手統計供應商逾期率，產生圖表與交付月報">
+      <a class="preview" href="/v/20261230-ui3/assistant-full.webp" data-origin="770 500" aria-label="放大檢視企業 AI 助手畫面">
+        <img src="/v/20261230-ui3/assistant-full.webp" width="2160" height="1350" alt="企業 AI 助手統計供應商逾期率，產生圖表與交付月報">
         <span class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></span>
       </a>
-      <figcaption class="caption"><span>示意畫面採用模擬資料，AI 回應為預先撰寫。</span><a class="preview-link" aria-label="放大檢視寫入確認畫面" href="/v/20261230-astra/assistant-approval.webp" data-origin="680 110" data-alt="企業 AI 助手在寫入月報前列出檔案路徑與內容，等待使用者確認">查看寫入確認畫面 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></a></figcaption>
+      <figcaption class="caption"><span>示意畫面採用模擬資料，AI 回應為預先撰寫。</span><a class="preview-link" aria-label="放大檢視寫入確認畫面" href="/v/20261230-ui3/assistant-approval.webp" data-origin="680 110" data-alt="企業 AI 助手在寫入月報前列出檔案路徑與內容，等待使用者確認">查看寫入確認畫面 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></a></figcaption>
     </figure>
     <div>
       <h3>月報製作流程</h3>
@@ -205,7 +208,9 @@ dd {margin: 0; font-size: 15px; color: var(--copy); text-wrap: pretty}
     <dl class="features">
       <div><dt>任務執行</dt><dd>規劃多步驟任務並呼叫工具，支援子代理。</dd></div>
       <div><dt>文件處理</dt><dd>編輯與預覽 Word、Excel、PPT，辨識 PDF 與圖片。</dd></div>
-      <div><dt>操作確認</dt><dd>寫入檔案或執行命令前，顯示內容並取得使用者同意。</dd></div>
+      <div><dt>操作確認</dt><dd>寫入檔案或執行命令前，顯示內容並取得使用者同意，授權僅限該次對話。</dd></div>
+      <div><dt>讀取範圍</dt><dd>標示讀取的檔案與行數，內容未讀完時提醒使用者。</dd></div>
+      <div><dt>資料保護</dt><dd>標示為機密的檔案僅交由核准的私有模型處理，管制資料不送往模型。</dd></div>
       <div><dt>擴充管理</dt><dd>透過中央市場統一發布與更新技能、外掛與助手。</dd></div>
     </dl>
     <p class="tech"><b>技術</b>Python、FastAPI、Vue 3、MCP、A2A。支援 Windows 與 macOS。</p>
